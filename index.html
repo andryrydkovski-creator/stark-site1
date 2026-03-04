@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Старк — Костоправ | Мануальная коррекция</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .medical-blue { color: #2563eb; }
+        .bg-medical-blue { background-color: #2563eb; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Навигация -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200 py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center shadow-lg">
+                    <i data-lucide="activity" class="text-white w-6 h-6"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-black tracking-tighter text-blue-600 block leading-none uppercase">СТАРК</span>
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Костоправ</span>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-8 text-xs font-bold uppercase tracking-widest text-slate-500">
+                <a href="#about" class="hover:text-blue-600">Методика</a>
+                <a href="#diseases" class="hover:text-blue-600">Заболевания</a>
+                <a href="#contacts" class="hover:text-blue-600">Контакты</a>
+            </div>
+            <a href="tel:+79000000000" class="flex items-center gap-2 font-bold text-sm text-slate-700">
+                <i data-lucide="phone" class="w-4 h-4 text-blue-600"></i>
+                +7 (900) 000-00-00
+            </a>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <section class="pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="inline-block px-4 py-2 rounded-full bg-blue-50 text-blue-600 text-[10px] font-black uppercase tracking-widest mb-6 border border-blue-100">
+                    Безопасная коррекция позвоночника
+                </span>
+                <h1 class="text-5xl lg:text-7xl font-black text-blue-900 leading-none mb-8 uppercase tracking-tighter">
+                    Верните <br> <span class="text-blue-600">свободу</span> <br> движения
+                </h1>
+                <p class="text-lg text-slate-600 mb-10 max-w-lg leading-relaxed">
+                    Авторская методика ручной коррекции, направленная на устранение первопричины болей.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contacts" class="px-8 py-4 bg-blue-600 text-white rounded-2xl font-black uppercase tracking-widest text-xs shadow-xl hover:bg-blue-700 transition-all">
+                        Записаться на прием
+                    </a>
+                    <div class="px-6 py-4 border border-slate-200 rounded-2xl bg-white flex items-center gap-4">
+                        <span class="text-2xl font-black text-blue-600">5+</span>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase leading-tight">Лет успешной<br>практики</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="aspect-[4/5] rounded-3xl overflow-hidden border-8 border-white shadow-2xl bg-slate-200">
+                    <!-- Замените src на вашу ссылку на фото, когда загрузите его -->
+                    <img src="input_file_1.png" alt="Старк" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Заболевания -->
+    <section id="diseases" class="py-24 bg-white px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black text-blue-900 uppercase tracking-tight">С чем мы работаем</h2>
+                <div class="w-20 h-1.5 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-8 rounded-3xl border border-slate-100 bg-slate-50 hover:shadow-xl transition-all">
+                    <i data-lucide="activity" class="text-blue-600 mb-4"></i>
+                    <h3 class="font-black uppercase mb-2">Сколиоз</h3>
+                    <p class="text-sm text-slate-500">Искривление позвоночника и нарушение осанки.</p>
+                </div>
+                <div class="p-8 rounded-3xl border border-slate-100 bg-slate-50 hover:shadow-xl transition-all">
+                    <i data-lucide="shield-check" class="text-blue-600 mb-4"></i>
+                    <h3 class="font-black uppercase mb-2">Грыжа диска</h3>
+                    <p class="text-sm text-slate-500">Снятие боли и декомпрессия сегментов.</p>
+                </div>
+                <div class="p-8 rounded-3xl border border-slate-100 bg-slate-50 hover:shadow-xl transition-all">
+                    <i data-lucide="star" class="text-blue-600 mb-4"></i>
+                    <h3 class="font-black uppercase mb-2">Остеохондроз</h3>
+                    <p class="text-sm text-slate-500">Восстановление подвижности и кровотока.</p>
+                </div>
+                <div class="p-8 rounded-3xl border border-slate-100 bg-slate-50 hover:shadow-xl transition-all">
+                    <i data-lucide="user-check" class="text-blue-600 mb-4"></i>
+                    <h3 class="font-black uppercase mb-2">Подвывих</h3>
+                    <p class="text-sm text-slate-500">Возвращение позвонков в их ложе.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer id="contacts" class="bg-blue-900 text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div>
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center">
+                        <i data-lucide="activity" class="text-blue-900 w-5 h-5"></i>
+                    </div>
+                    <span class="text-xl font-black uppercase tracking-tighter">СТАРК</span>
+                </div>
+                <p class="text-blue-200 text-sm">Профессиональная помощь в восстановлении здоровья позвоночника.</p>
+            </div>
+            <div>
+                <h4 class="text-xs font-black uppercase tracking-widest text-blue-400 mb-6">Контакты</h4>
+                <div class="space-y-4 font-bold">
+                    <p class="flex items-center gap-3"><i data-lucide="phone" class="w-4 h-4"></i> +7 (900) 000-00-00</p>
+                    <p class="flex items-center gap-3"><i data-lucide="map-pin" class="w-4 h-4"></i> г. Москва, ул. Примерная, 10</p>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-xs font-black uppercase tracking-widest text-blue-400 mb-6">Запись</h4>
+                <p class="text-sm text-blue-200 mb-4">Оставьте заявку в WhatsApp или позвоните нам.</p>
+                <div class="flex gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center"><i data-lucide="message-square"></i></div>
+                    <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center"><i data-lucide="instagram"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Инициализация иконок
+        lucide.createIcons();
+    </script>
+</body>
+</html>
